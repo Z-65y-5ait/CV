@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;900&display=swap');
+
+body {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    background-color: rgb(70, 69, 69);
+}
+
+#my-card-text {
+    border-radius: 0 0 10px 10px;
+    padding: 20px;
+    height: auto;
+}
+
+#my-card-body {
+    padding: 0 !important;
+    margin: 20px;
+}
+
+#my-card {
+    width: 280px;
+    border-radius: 0;
+    float: left;
+}
+
+#img-card {
+    width: 60%;
+    max-width: 200px;
+    margin: 0 auto;
+    display: block;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+.progress{
+    margin-right: 20px;
+}
+
+#hero {
+  position: relative;
+  background-image: url("OIP.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+#hero .hero-img {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+  z-index: 2;
+  opacity: 0.9;
+}
+
+#hero .hero-content {
+  margin-top: 20px;
+  z-index: 3;
+  font-size: 50px;
+}
+
+#hero h2, #hero p {
+  color: white;
+}
+
+.experience img{
+    width: 100%;
+    height: 489px;
+}
+
+.experience .card{
+    border-radius: 0 !important;
+}
+
+#last-section {
+    width: 100%;
+    height: 620px;
+    margin: 0;
+    padding: 0;
+}
+
+#last-section .row {
+    margin: 0;
+}
+
+#last-section .card-img-top {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.formation .dropdown-menu {
+    border-radius: 0 0 0.25rem 0.25rem;
+}
+
+#experience{
+    border-radius: 20px;
+    border: 2px solid black;
+    background-image: linear-gradient(gray, white);
+}
+
+#formation{
+    border-radius: 20px;
+    border: 2px solid black;
+    background-image: linear-gradient(gray, white);
+}
